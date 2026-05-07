@@ -23,13 +23,17 @@ Currently focused on Competitive Programming, Web Development, and exploring AI 
 
 ## 📊 GitHub Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=arsakib299&show_icons=true&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=arsakib299&show_icons=true&theme=tokyonight" />
+</p>
 
 ---
 
 ## 🔥 Most Used Languages
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arsakib299&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arsakib299&layout=compact&theme=tokyonight" />
+</p>
 
 ---
 
