@@ -37,7 +37,7 @@ Currently focused on Competitive Programming, Web Development, and exploring AI 
 
 ---
 
-## 🌐 Contact Information
+## Contact Information
 
 - 📧 Email: arsakib299@gmail.com
 
