@@ -1,16 +1,42 @@
-## Hi there 👋
+<h1 align="center">Md Asfikur Rahman Sakib</h1>
 
-<!--
-**arsakib299/arsakib299** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+<h3 align="center">
+CSE Student | Competitive Programmer | Future AI & ML Engineer
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+I am a Computer Science & Engineering (CSE) student at Daffodil International University (DIU), passionate about problem solving, software development, Artificial Intelligence, and Machine Learning.  
+Currently focused on Competitive Programming, Web Development, and exploring AI & ML technologies.
+</p>
+
+---
+
+## 🛠 Languages & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,git,github,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=arsakib299&show_icons=true&theme=tokyonight)
+
+---
+
+## 🔥 Most Used Languages
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=arsakib299&layout=compact&theme=tokyonight)
+
+---
+
+## 🌐 Contact Information
+
+- 📧 Email: arsakib299@gmail.com
+
+---
+
+<h3 align="center">⭐ Keep Learning & Keep Coding ⭐</h3>
